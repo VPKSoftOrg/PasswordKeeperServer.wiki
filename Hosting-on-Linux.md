@@ -126,3 +126,6 @@ dotnet PasswordKeeper.DatabaseMigrations.dll -c "Server=localhost;Port=3306;Data
 ```sh
 sudo ufw allow 50170/tcp
 ```
+
+# Attribution
+Based on the article [Host ASP.NET Core on Linux with Nginx](https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/linux-nginx?view=aspnetcore-9.0&tabs=linux-ubuntu)
